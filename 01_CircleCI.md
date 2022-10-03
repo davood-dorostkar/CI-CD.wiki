@@ -37,3 +37,10 @@
 docker:
   - image: cimg/node:14.15.4
 ```
+## CirclCI badge
+[help](https://circleci.com/docs/status-badges)
+ 
+1. In project's readme.md, add the badge code:
+```
+[![CircleCI](https://circleci.com/gh/davood-dorostkar/isorter.svg?style=shield&circle-token=9999999999999999999)](google.com)
+```
