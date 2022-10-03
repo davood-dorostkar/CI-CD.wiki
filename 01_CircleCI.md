@@ -17,6 +17,8 @@
 > If working on `Jest` tests in front-end, use `Node orb-free-workflow`.
 
 ## Config the Project
+[sample config](https://github.com/davood-dorostkar/CI-CD/blob/main/circleci/config.yml)
+
 3. In your repo, make a folder `.circleci` inside which a file `config.yml`. 
 
 ![](https://github.com/davood-dorostkar/CI-CD/blob/main/circleci/4.png)
