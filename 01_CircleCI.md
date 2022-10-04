@@ -46,3 +46,5 @@ docker:
 ```
 2. If your repo is private you need the token. otherwise remove it. find the token in your circleci: go to the project's settings. go to `API permissions`. then add new token. 
 ![](https://github.com/davood-dorostkar/CI-CD/blob/main/circleci/5.png)
+
+3. to change its style, use either `style=svg` or `style=shield` in the badge code.
